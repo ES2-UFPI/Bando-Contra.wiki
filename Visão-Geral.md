@@ -1,4 +1,4 @@
-![aaaa](https://i.imgur.com/fpqufHv.png)
+![aaaa](https://i.imgur.com/EFm96Mn.jpg)
 
 Será utilizado a arquitetura MTV (Model, Template e View), semelhante à arquitetura MVC (Model, View, Controller). O framework de desenvolvimento web chamado Django implementa essa arquitetura em sua estrutura, ele será aplicado neste projeto em conjunto com a linguagem de programação Python.
 
@@ -24,7 +24,7 @@ Camada responsável por mapear e manipular o banco de dados. Ele contém os camp
 ### Banco de dados
 A aplicação utilizará o Banco de Dados SQLite, instalado localmente. Este módulo possui baixa complexidade, apenas fornecendo um serviço de persistência de Dados a serem utilizados (lidos e escritos), pelo servidor WEB.
 
-#Padrões de Projetos Utilizados
+# Padrões de Projetos Utilizados
 
 ## Facade 
 É uma classe que fornece uma interface simples para um subsistema complexo que contém muitas partes que se movem. Uma fachada pode fornecer funcionalidades limitadas em comparação a  trabalhar com os subsistemas diretamente, também é um objeto que provê uma interface simplificada para um corpo de código maior, como por exemplo, uma biblioteca de classes. Contudo, ela inclui apenas aquelas funcionalidades que o cliente se importa. A ideia de implementação desse padrão, é garantir que ao implementar funcionalidades mais complexas, promovendo um fraco acoplamento entre os subsistemas e seus clientes.
@@ -34,7 +34,7 @@ O Factory Method é um padrão criacional de projeto que fornece uma interface p
 
 # Diagrama de Implantação
 
-![](https://imgur.com/a/4K7Hwho)
+![](https://i.imgur.com/MaULzpo.png)
 
 # Definição Tecnológica
 
