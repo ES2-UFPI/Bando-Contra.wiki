@@ -1,4 +1,4 @@
-![](https://imgur.com/a/YLECmgJ)
+![aaaa](https://i.imgur.com/fpqufHv.png)
 
 Será utilizado a arquitetura MTV (Model, Template e View), semelhante à arquitetura MVC (Model, View, Controller). O framework de desenvolvimento web chamado Django implementa essa arquitetura em sua estrutura, ele será aplicado neste projeto em conjunto com a linguagem de programação Python.
 
