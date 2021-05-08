@@ -13,6 +13,7 @@
 ## 3. URLs
 ## 4. Views
 ## 5. Templates
+https://i.ibb.co/XscYM7v/python-installation-options.png
 
 [Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 
