@@ -14,6 +14,8 @@
 ## 4. Views
 ## 5. Templates
 
+[Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
+
 # EXEMPLO DE PERSISTÊNCIA
 
 ## 1. Models
