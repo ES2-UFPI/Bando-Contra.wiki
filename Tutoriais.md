@@ -46,7 +46,6 @@ Após em instalado deve-se incluir crispy_forms em INSTALLED_APPS em settings.py
 
     'crispy_forms',
 
-)
-`
+)`
 
 Para utilizar formulários crispy, deve incluir `{% crispy %}` no início do template e utilizar o filtro `|crispy`  nos formulários (Ex: `{{ form|crispy }}`) ou o filtro `|as_crispy_field` em um campo do formulário (Ex: `{{ field|as_crispy_field }}`).
