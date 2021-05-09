@@ -139,7 +139,7 @@ admin.site.register(Compra)
 ~~~
 Ao final de alterações em modelos, deve-se executar `python manage.py makemigrations` seguido de `python manage.py migrate`, obrigatoriamente nessa ordem.
 ## 2. Forms
-Para cadastrar e editar modelos, o django disponibiliza a classe ModelForm para criar formulários a partir de modelos. Em nosso exemplo, foi feito da seguinte forma:
+Para cadastrar e editar modelos, o django disponibiliza a classe ModelForm para criar formulários a partir de modelos. Em nosso exemplo, foi feito da seguinte forma no arquivo `forms.py`:
 ~~~python
 from django import forms
 from django.forms import ModelForm
