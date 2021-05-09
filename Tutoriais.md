@@ -9,11 +9,41 @@
 # EXEMPLO BÁSICO
 
 ## 1. Inicie o projeto Django
+
+para iniciar um projeto Django vamos digitar o seguinte comando no terminal `django-admin startproject mysite .`. O ponto . é crucial por que ele diz para o script instalar o Django no diretório atual (o ponto . é um atalho para referenciar este diretório).
+
 ## 2. Criei um aplicação
+
+Para criar uma aplicação no Django usamos o seguinte comando: `python manage.py startapp nomeDoAplicativo` ou `python3 manage.py startapp nomeDoAplicativo` para quem está no linux. Após você rodar o comando anterior, um diretório foi criado com vários arquivos dentro, esses arquivos são essenciais para que nossa aplicação funcione, esses arquivos são os models, Views e outras.
+
 ## 3. URLs
+
+No arquivo URLs dentro do App que criamos, definimos a url das páginas que vamos criar, para fim de exemplo vamos colocar apenas uma url, que será da página inicial.
+
+`path(‘index/’, views.index, name=”index”)`
+
+Esse trecho de código acima e uma função que recebe três parâmetros, primeiro a definição da URL, depois temos a função que é importada da Views e por fim o nome da URL, esse ultimo parâmetros é opcional.
+
 ## 4. Views
+
+No arquivo Views vamos criar a função index, nessa função vai ficar a lógica da página, para fins de exemplo vamos apenas definir a função e retornar um Hello World.
+
+
+```
+def index(request):
+	
+	context = { title: “Hello World” }
+	return render(request, ‘nomeDoApp/template.html’, context)
+```
+
+
 ## 5. Templates
-https://i.ibb.co/XscYM7v/python-installation-options.png
+
+Para criar um template (Página HTML), primeiro crie o diretório, Dentro do aplicativo que criamos, vamos criar uma pasta com o nome templates, depois vamos criar uma pasta com o nome do aplicativo e dentro desta pasta criamos os templates.
+
+No vídeo abaixo é explicado com mais cada uma desses arquivos e como faz para poder iniciar uma aplicação.
+
+[Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 
 [Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 
