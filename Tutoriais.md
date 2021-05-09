@@ -45,8 +45,6 @@ No vídeo abaixo é explicado com mais cada uma desses arquivos e como faz para 
 
 [Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 
-[Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
-
 # EXEMPLO DE PERSISTÊNCIA
 
 ## 1. Models
