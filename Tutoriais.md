@@ -154,7 +154,7 @@ class CompraForm(ModelForm):
 ## 3. Views e Templates
 Para o exemplo escolhido, há 3 páginas que interagem com os dados e cada uma tem uma view própria.
 
-Antes de declaras as views, é necessário importar alguns módulos que serão utilizados. No início de `views.py` tem:
+Antes de declarar as views, é necessário importar alguns módulos que serão utilizados. No início de `views.py` tem:
 ~~~python
 from django.shortcuts import render, redirect, get_object_or_404
 
