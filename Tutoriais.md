@@ -193,6 +193,16 @@ Dado a lista como contexto, através da linguagem de template do Django é poss�
 </body>
 </html>
 ~~~
+Links para as outras páginas foram adicionas nesse template seguindo os seguintes padrões especificados em `urls.py`:
+~~~python
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', views.index, name='index'),
+    path('listar/', views.listar, name='listar'),
+    path('cadastrar/', views.cadastrar, name='cadastrar'),
+    path('editar/<int:pk>/', views.editar, name='editar')
+]
+~~~
 ### Cadastrar
 Outra página é responsável por utilizar o ModelForm criado para cadastrar um novo item.
 
@@ -208,7 +218,7 @@ def cadastrar(request):
         form = CompraForm()
     return render(request, 'core/cadastrar.html', {'form': form})
 ~~~
-
+No arquivo html, `{% csrf_token %}` e `{{ form.as_p }}` são utilizados dentro da tag form a visulização dos campos do formulário, como exposto a seguir:
 ~~~html
 <!DOCTYPE html>
 <html lang="en">
@@ -229,7 +239,7 @@ def cadastrar(request):
 </html>
 ~~~
 ### Editar
-
+Por último, há uma página para edição de um item da lista de compras. É semelhante a página de cadastro, porém a instância do modelo deve ser passado como parâmetro na criação do `ModelForm`. Além disso, é utilizado o mesmo template de cadastro.
 ~~~python
 def editar(request, pk):
     compra = get_object_or_404(Compra,id=pk)
