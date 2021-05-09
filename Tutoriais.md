@@ -41,8 +41,56 @@ from .models import Compra
 
 admin.site.register(Compra)
 ~~~
-## 2. Views
-## 3. Templates
+## 2. Forms
+
+~~~python
+from django import forms
+from django.forms import ModelForm
+
+from .models import Compra
+
+class CompraForm(ModelForm):
+    class Meta:
+        model = Compra
+        fields = {'item'}
+~~~
+## 3. Views
+
+### Listar
+
+~~~python
+def listar(request):
+    lista = Compra.objects.all()
+    return render(request, 'core/listar.html', {'lista': lista})
+~~~
+### Cadastrar
+
+~~~python
+def cadastrar(request):
+    if request.method == "POST":
+        form = CompraForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('listar')
+    else:
+        form = CompraForm()
+    return render(request, 'core/cadastrar.html', {'form': form})
+~~~
+### Editar
+
+~~~python
+def editar(request, pk):
+    compra = get_object_or_404(Compra,id=pk)
+    if request.method == "POST":
+        form = CompraForm(request.POST, instance=compra)
+        if form.is_valid():
+            form.save()
+            return redirect('listar')
+    else:
+        form = CompraForm(instance=compra)
+    return render(request, 'core/cadastrar.html', {'form': form})
+~~~
+## 4. Templates
 
 # BOOTSTRAP
 
