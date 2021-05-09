@@ -20,13 +20,26 @@ https://i.ibb.co/XscYM7v/python-installation-options.png
 # EXEMPLO DE PERSISTÊNCIA
 
 ## 1. Models
+No arquivo `blog/models.py` definimos todos os objetos chamados Modelos, este é um lugar em que vamos definir a lista de compras.
+~~~python
+from django.db import models
+
+class Compra(models.Model):
+    item = models.CharField(
+        'item',
+        default=None,
+        max_length=255,
+        null=False,
+        blank=False
+    )
+~~~
 ## 2. Views
 ## 3. Templates
 
 # BOOTSTRAP
 
 ## 1. CSS
-Copie e cole esse estilo no <head> do html antes de qualquer outro estilo para carregar o css:
+Copie e cole esse estilo no `<head>` do html antes de qualquer outro estilo para carregar o css:
 
 ~~~html
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0" crossorigin="anonymous">
