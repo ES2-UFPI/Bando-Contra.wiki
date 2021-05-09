@@ -94,12 +94,14 @@ Esse trecho de código acima e uma função que recebe três parâmetros, primei
 No arquivo Views vamos criar a função index, nessa função vai ficar a lógica da página, para fins de exemplo vamos apenas definir a função e retornar um Hello World.
 
 
-```
+~~~python
+from django.shortcuts import render
+
 def index(request):
 	
 	context = { title: “Hello World” }
 	return render(request, ‘nomeDoApp/template.html’, context)
-```
+~~~
 
 
 ## 5. Templates
@@ -147,7 +149,7 @@ class CompraForm(ModelForm):
         model = Compra
         fields = {'item'}
 ~~~
-## 3. Views
+## 3. Views e Templates
 
 ### Listar
 
@@ -155,6 +157,28 @@ class CompraForm(ModelForm):
 def listar(request):
     lista = Compra.objects.all()
     return render(request, 'core/listar.html', {'lista': lista})
+~~~
+
+~~~html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar</title>
+</head>
+<body>
+    <h1>Compras</h1>
+    <br>
+    <ul>
+        {% for compra in lista %}
+            <li>{{ compra.item }} <a href="{% url 'editar' compra.id %}">editar</a></li>
+        {% endfor %}
+    </ul>
+    <a href="{% url 'cadastrar' %}">Cadastrar</a>
+</body>
+</html>
 ~~~
 ### Cadastrar
 
@@ -168,6 +192,26 @@ def cadastrar(request):
     else:
         form = CompraForm()
     return render(request, 'core/cadastrar.html', {'form': form})
+~~~
+
+~~~html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar</title>
+</head>
+<body>
+    <h1>Cadastrar comprar</h1>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="save btn btn-default">Save</button>
+    </form>
+</body>
+</html>
 ~~~
 ### Editar
 
@@ -183,7 +227,6 @@ def editar(request, pk):
         form = CompraForm(instance=compra)
     return render(request, 'core/cadastrar.html', {'form': form})
 ~~~
-## 4. Templates
 
 # BOOTSTRAP
 
