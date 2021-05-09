@@ -113,9 +113,10 @@ No vídeo abaixo é explicado com mais cada uma desses arquivos e como faz para 
 [Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 
 # EXEMPLO DE PERSISTÊNCIA
+A seguir o processo de criação de um exemplo simples de persistência, os passos mostram como armazenar uma lista de compras e visualizá-la em uma página HTML.
 
 ## 1. Models
-No arquivo `blog/models.py` definimos todos os objetos chamados Modelos, este é um lugar em que vamos definir a lista de compras.
+No arquivo `models.py` definimos todos os objetos chamados Modelos, este é um lugar em que vamos definir a lista de compras.
 ~~~python
 from django.db import models
 
@@ -128,7 +129,7 @@ class Compra(models.Model):
         blank=False
     )
 ~~~
-Todo modelo criado em `models.py` deve ser registrado em `admin.py` da seguinte forma
+Todo modelo criado em `models.py` deve ser registrado em `admin.py` da seguinte forma:
 ~~~python
 from django.contrib import admin
 
@@ -137,7 +138,7 @@ from .models import Compra
 admin.site.register(Compra)
 ~~~
 ## 2. Forms
-
+Para cadastrar e editar modelos, o django disponibiliza a classe ModelForm para criar formulários a partir de modelos. Em nosso exemplo, foi feito da seguinte forma:
 ~~~python
 from django import forms
 from django.forms import ModelForm
@@ -150,15 +151,27 @@ class CompraForm(ModelForm):
         fields = {'item'}
 ~~~
 ## 3. Views e Templates
+Para o exemplo escolhido, há 3 páginas que interagem com os dados e cada uma tem uma view própria.
+
+Antes de declaras as views, é necessário importar alguns módulos que serão utilizados. No início de `views.py` tem:
+~~~python
+from django.shortcuts import render, redirect, get_object_or_404
+
+from .models import Compra
+from .forms import CompraForm
+~~~
 
 ### Listar
+A primeira página apenas lista todos os itens cadastrados. 
+
+A view acessa o banco de dados para obter os itens da lista e retorna ao cliente o template.
 
 ~~~python
 def listar(request):
     lista = Compra.objects.all()
     return render(request, 'core/listar.html', {'lista': lista})
 ~~~
-
+Dado a lista como contexto, através da linguagem de template do Django é possível acessar os itens da seguinte forma:
 ~~~html
 <!DOCTYPE html>
 <html lang="en">
@@ -181,7 +194,9 @@ def listar(request):
 </html>
 ~~~
 ### Cadastrar
+Outra página é responsável por utilizar o ModelForm criado para cadastrar um novo item.
 
+Nesse caso, a requisição pode ser um método POST ou GET caso o cliente esteja solicitando o template ou enviando dados do formulário, respectivamente. Há um desvio condicional para tratar cada caso. Quando o cliente enviar os dados do formulário, ainda é necessário verificar se eles são válidos. Após a validação, tudo é salvo no banco de dados e o cliente é redirecionado para página de lista de itens. Tudo isso é implementado da seguinte forma:
 ~~~python
 def cadastrar(request):
     if request.method == "POST":
