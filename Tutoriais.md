@@ -33,6 +33,14 @@ class Compra(models.Model):
         blank=False
     )
 ~~~
+Todo modelo criado em `models.py` deve ser registrado em `admin.py` da seguinte forma
+~~~python
+from django.contrib import admin
+
+from .models import Compra
+
+admin.site.register(Compra)
+~~~
 ## 2. Views
 ## 3. Templates
 
