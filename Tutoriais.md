@@ -196,7 +196,7 @@ Dado a lista como contexto, através da linguagem de template do Django é poss�
 ### Cadastrar
 Outra página é responsável por utilizar o ModelForm criado para cadastrar um novo item.
 
-Nesse caso, a requisição pode ser um método POST ou GET caso o cliente esteja solicitando o template ou enviando dados do formulário, respectivamente. Há um desvio condicional para tratar cada caso. Quando o cliente enviar os dados do formulário, ainda é necessário verificar se eles são válidos. Após a validação, tudo é salvo no banco de dados e o cliente é redirecionado para página de lista de itens. Tudo isso é implementado da seguinte forma:
+Nesse caso, a requisição pode ser um método GET ou POST caso o cliente esteja solicitando o template ou enviando dados do formulário, respectivamente. Há um desvio condicional para tratar cada caso. Quando o cliente enviar os dados do formulário, ainda é necessário verificar se eles são válidos. Após a validação, tudo é salvo no banco de dados e o cliente é redirecionado para página de lista de itens. Tudo isso é implementado da seguinte forma:
 ~~~python
 def cadastrar(request):
     if request.method == "POST":
