@@ -8,3 +8,5 @@ Este é o home do projeto Bando-contra, uma plataforma para auxiliar pessoas que
 [Arquitetura do Software](https://github.com/ES2-UFPI/Bando-Contra/wiki/Vis%C3%A3o-Geral)
 
 [Tutoriais](https://github.com/ES2-UFPI/Bando-Contra/wiki/Tutoriais)
+
+[Product backlog](https://docs.google.com/spreadsheets/d/1JnIlt9nq2GYEq1T6kpeoy2XofQuGDEhMECexW3pX7us/edit?usp=sharing)
