@@ -26,6 +26,7 @@ Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
 Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 ## História Planejada do Sprint
+- [] teste
 
 Casos de Uso       | Tarefa  | Issues   |  Pontos | Responsável	| Finalizada
 --------------     | ------- | -------- |  ------ |   --------  | ---------
