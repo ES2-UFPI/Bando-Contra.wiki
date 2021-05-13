@@ -28,12 +28,12 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 ## História Planejada do Sprint
 - [ ] Não
 
-Casos de Uso                         | Tarefa  | Issues   |  Pontos | Responsável  | Finalizada
------------------------              | ------- | -------- |  ------ | -----------  | ----------
-Usuário	Cadastrar perfil Cliente     |         |          |    5    |	           | Não
-Usuário	Cadastrar perfil Parceiro    |         |          |    5    | 	           | Não
-Usuário	Visualizar perfil Cliente    |         |          |    3    |	           | Não
-Usuário	Visualizar perfil Parceiro   |         |          |    3    |		   | Não
-Usuário	Editar perfil Cliente	     |         |          |    5    |	           | Não
-Usuário	Editar perfil Parceiro	     |         |          |    5    |              | Não
+Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsável  | Finalizada
+------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
+Usuário	      | Cadastrar perfil Cliente     |          |    5     |              | Não
+Usuário	      | Cadastrar perfil Parceiro    |          |    5     |              | Não
+Usuário	      | Visualizar perfil Cliente    |          |    3     |              | Não
+Usuário       |	Visualizar perfil Parceiro   |          |    3     |              | Não
+Usuário       |	Editar perfil Cliente	     |          |    5     |              | Não
+Usuário       |	Editar perfil Parceiro	     |          |    5     |              | Não
 
