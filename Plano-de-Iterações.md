@@ -29,10 +29,10 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso       | Tarefa  | Issues   |  Pontos | Responsável	| Finalizada
 --------------     | ------- | -------- |  ------ |   --------  | ---------
-Usuário	Cadastrar  | perfil  | Cliente	|   5	  |	        |  - [ ]
-Usuário	Cadastrar  | perfil  | Parceiro	|   5	  | 	        |  - [ ]
-Usuário	Visualizar | perfil  | Cliente	|   3     |	        |  - [ ]
-Usuário	Visualizar | perfil  | Parceiro	|   3	  |		|  - [ ]
-Usuário	Editar     | perfil  | Cliente	|   5	  |	        |  - [ ]
-Usuário	Editar     | perfil  | Parceiro	|   5     |             |  - [ ]
+Usuário	Cadastrar  | perfil  | Cliente	|   5	  |	        |  -[ ]
+Usuário	Cadastrar  | perfil  | Parceiro	|   5	  | 	        |  -[ ]
+Usuário	Visualizar | perfil  | Cliente	|   3     |	        |  -[ ]
+Usuário	Visualizar | perfil  | Parceiro	|   3	  |		|  -[ ]
+Usuário	Editar     | perfil  | Cliente	|   5	  |	        |  -[ ]
+Usuário	Editar     | perfil  | Parceiro	|   5     |             |  -[ ]
 
