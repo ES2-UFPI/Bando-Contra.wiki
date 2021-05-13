@@ -26,5 +26,6 @@ Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
 Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 ## História Planejada do Sprint
-[ ] alguma coisa na frente
-[X] outra cosa
+-[ ] alguma coisa na frente
+
+-[x] outra cosa
