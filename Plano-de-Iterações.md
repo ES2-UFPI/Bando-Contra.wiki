@@ -13,7 +13,7 @@ Descrição       | Valor
 --------------- | -----
 Data de início  | 17/05/2021
 Data de Término | 31/05/2021
-Total de Pontos | X
+Total de Pontos | 26
 Duração         | 14
 Líder           | [Anderson Baêta](https://github.com/abaeta)
 
@@ -26,7 +26,6 @@ Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
 Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 ## História Planejada do Sprint
-- [ ] Não
 
 Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsável  | Finalizada
 ------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
