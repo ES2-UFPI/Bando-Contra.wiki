@@ -28,12 +28,12 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 ## História Planejada do Sprint
 - [ ] Não
 
-Casos de Uso  | Tarefa                       | Issues   | Número |  Pontos  | Responsável  | Finalizada
-------------  |  ------------------------    | -------  | -----  | -------- |  ----------  | -----------
-Usuário	      | Cadastrar perfil Cliente     | Desenvolver model cliente<br>Desenvolver ModelForm de cliente<br>Desenvolver lógica de negócio da tarefa (view)<br>Desenvolver página (html, css/bootstrap e javascript)        | 1<br>2<br>3<br>4 |    5     |              | Não
-Usuário	      | Cadastrar perfil Parceiro    | Desenvolver model parceiro<br>Desenvolver ModelForm de parceiro<br>Desenvolver lógica de negócio da tarefa (view)<br>Desenvolver página (html, css/bootstrap e javascript)        | 5<br>6<br>7<br>8 |    5     |              | Não
-Usuário	      | Visualizar perfil Cliente    | Desenvolver model cliente<br>Desenvolver página (html, cas/bootstrap e javascript)         | 1<br>9 |    3     |              | Não
-Usuário       |	Visualizar perfil Parceiro   | Desenvolver model parceiro<br>Desenvolver página (html, cas/bootstrap e javascript)           | 5<br>10 |    3     |              | Não
-Usuário       |	Editar perfil Cliente	     | Desenvolver model cliente<br>Desenvolver ModelForm de cliente<br>Desenvolver lógica de negócio da tarefa (view)<br>Desenvolver página (html, css/bootstrap e javascript)        | 1<br>2<br>11<br>4 |    5     |              | Não
-Usuário       |	Editar perfil Parceiro	     | Desenvolver model parceiro<br>Desenvolver ModelForm de parceiro<br>Desenvolver lógica de negócio da tarefa (view)<br>Desenvolver página (html, css/bootstrap e javascript)         | 5<br>6<br>12<br>8 |    5     |              | Não
+Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsável  | Finalizada
+------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
+Usuário	      | Cadastrar perfil Cliente     | [#1]() [#2]() [#3]() [#4]() |    5     |              | Não
+Usuário	      | Cadastrar perfil Parceiro    | [#5]() [#6]() [#7]() [#8]() |    5     |              | Não
+Usuário	      | Visualizar perfil Cliente    | [#1]() [#9]() |    3     |              | Não
+Usuário       |	Visualizar perfil Parceiro   | [#5]() [#10]()         |    3     |              | Não
+Usuário       |	Editar perfil Cliente	     | [#1]() [#2]() [#11]() [#4]() |    5     |              | Não
+Usuário       |	Editar perfil Parceiro	     | [#5]() [#6]() [#12]() [#8]()|    5     |              | Não
 
