@@ -1,5 +1,5 @@
 # Atalhos
-[1º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#1ºIteração)
+[1º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#1º-Iteração)
 
 # Histórico de revisões deste documento
 
