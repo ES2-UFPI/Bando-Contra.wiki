@@ -37,6 +37,3 @@ Usuário       |	Visualizar perfil Parceiro   | Desenvolver model parceiro<br>De
 Usuário       |	Editar perfil Cliente	     | Desenvolver model cliente<br>Desenvolver ModelForm de cliente<br>Desenvolver lógica de negócio da tarefa (view)<br>Desenvolver página (html, css/bootstrap e javascript)        | 1<br>2<br>11<br>4 |    5     |              | Não
 Usuário       |	Editar perfil Parceiro	     | Desenvolver model parceiro<br>Desenvolver ModelForm de parceiro<br>Desenvolver lógica de negócio da tarefa (view)<br>Desenvolver página (html, css/bootstrap e javascript)         | 5<br>6<br>12<br>8 |    5     |              | Não
 
-
-
-
