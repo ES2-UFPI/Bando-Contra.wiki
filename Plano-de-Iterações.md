@@ -1,4 +1,5 @@
 # Atalhos
+[1º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#1ºIteração)
 
 # Histórico de revisões deste documento
 
@@ -34,5 +35,4 @@ Usuário	      | Cadastrar perfil Parceiro    | [#5]() [#6]() [#7]() [#8]() |   
 Usuário	      | Visualizar perfil Cliente    | [#1]() [#9]() |    3     |              | Não
 Usuário       |	Visualizar perfil Parceiro   | [#5]() [#10]()         |    3     |              | Não
 Usuário       |	Editar perfil Cliente	     | [#1]() [#2]() [#11]() [#4]() |    5     |              | Não
-Usuário       |	Editar perfil Parceiro	     | [#5]() [#6]() [#12]() [#8]()|    5     |              | Não
-
+Usuário       |	Editar perfil Parceiro	     | [#5]() [#6]() [#12]() [#8]()|    5     |               | Não
