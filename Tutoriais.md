@@ -108,6 +108,7 @@ def index(request):
 
 Para criar um template (Página HTML), primeiro crie o diretório, Dentro do aplicativo que criamos, vamos criar uma pasta com o nome templates, depois vamos criar uma pasta com o nome do aplicativo e dentro desta pasta criamos os templates.
 
+## Video
 No vídeo abaixo é explicado com mais cada uma desses arquivos e como faz para poder iniciar uma aplicação.
 
 [Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
