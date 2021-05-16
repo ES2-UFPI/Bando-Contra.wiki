@@ -315,6 +315,6 @@ INSTALLED_APPS = (
 Para utilizar formulários crispy, deve incluir `{% crispy %}` no início do template e utilizar o filtro `|crispy`  nos formulários (Ex: `{{ form|crispy }}`) ou o filtro `|as_crispy_field` em um campo do formulário (Ex: `{{ field|as_crispy_field }}`).
 
 # Tutoriais em vídeo
-[Parte 1](https://drive.google.com/drive/u/0/folders/1cXKvT5o4z1iK_e6T2q_HVpGvwi-fF5Jf)
+[Parte 1](https://drive.google.com/file/d/1Vpd842U8xp7gGsE67GOX1KQ08kSLaVIm/view?usp=sharing)
 [Parte 2](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 [Parte 3](https://drive.google.com/file/d/1kCa-YL_NsmHTQrwJvfN7HUlcjUJq7WDn/view?usp=sharing)
