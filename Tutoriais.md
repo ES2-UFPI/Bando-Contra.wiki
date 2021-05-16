@@ -253,7 +253,7 @@ def editar(request, pk):
         form = CompraForm(instance=compra)
     return render(request, 'core/cadastrar.html', {'form': form})
 ~~~
-##Video
+## Video
 [Video Tutorial](https://drive.google.com/file/d/1kCa-YL_NsmHTQrwJvfN7HUlcjUJq7WDn/view?usp=sharing)
 
 # BOOTSTRAP
