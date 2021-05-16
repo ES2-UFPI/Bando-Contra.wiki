@@ -1,5 +1,7 @@
 # PREPARAÇÃO PARA INSTALAÇÃO DO AMBIENTE DE DESENVOLVIMENTO
 
+[Tutorial em vídeo](https://drive.google.com/drive/u/0/folders/1cXKvT5o4z1iK_e6T2q_HVpGvwi-fF5Jf)
+
 Neste tutorial, você irá aprender como configurar o ambiente de desenvolvimento em Django. Para fazer isso, ao longo do tutorial você receberá instruções de como instalar diversos programas no seu computador e configurar algumas contas online caso necessário. Esta página reúne as instruções de instalação e registro em um só lugar.
 
 ## 1. Instale o Python
@@ -54,7 +56,7 @@ python3 -m venv nome_de_sua_escolha. para Linux ou MAC OS
 python -m venv nome_de_sua_escolha. Para Windows
 ~~~
 
-3. Para Iniciar vai no diretório que está a pasta com o nome que você escolheu para o seu ambiente virtual:
+3. Para Iniciar vá no diretório que está a pasta com o nome que você escolheu para o seu ambiente virtual:
 
 - Se for no linux ou Mac os faça:  nome_do_seu_ambiente/bin/activate
 - Se for no windows faça : nome_do_seu_ambiente/Scripts/activate
