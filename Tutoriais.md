@@ -1,7 +1,5 @@
 # PREPARAÇÃO PARA INSTALAÇÃO DO AMBIENTE DE DESENVOLVIMENTO
 
-[Tutorial em vídeo](https://drive.google.com/drive/u/0/folders/1cXKvT5o4z1iK_e6T2q_HVpGvwi-fF5Jf)
-
 Neste tutorial, você irá aprender como configurar o ambiente de desenvolvimento em Django. Para fazer isso, ao longo do tutorial você receberá instruções de como instalar diversos programas no seu computador e configurar algumas contas online caso necessário. Esta página reúne as instruções de instalação e registro em um só lugar.
 
 ## 1. Instale o Python
@@ -109,11 +107,6 @@ def index(request):
 ## 5. Templates
 
 Para criar um template (Página HTML), primeiro crie o diretório, Dentro do aplicativo que criamos, vamos criar uma pasta com o nome templates, depois vamos criar uma pasta com o nome do aplicativo e dentro desta pasta criamos os templates.
-
-## Video
-No vídeo abaixo é explicado com mais cada uma desses arquivos e como faz para poder iniciar uma aplicação.
-
-[Tutorial Video](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
 
 # EXEMPLO DE PERSISTÊNCIA
 A seguir o processo de criação de um exemplo simples de persistência, os passos mostram como armazenar uma lista de compras e visualizá-la em uma página HTML.
@@ -256,8 +249,6 @@ def editar(request, pk):
         form = CompraForm(instance=compra)
     return render(request, 'core/cadastrar.html', {'form': form})
 ~~~
-## Video
-[Video Tutorial](https://drive.google.com/file/d/1kCa-YL_NsmHTQrwJvfN7HUlcjUJq7WDn/view?usp=sharing)
 
 # BOOTSTRAP
 
@@ -322,3 +313,8 @@ INSTALLED_APPS = (
 ~~~
 
 Para utilizar formulários crispy, deve incluir `{% crispy %}` no início do template e utilizar o filtro `|crispy`  nos formulários (Ex: `{{ form|crispy }}`) ou o filtro `|as_crispy_field` em um campo do formulário (Ex: `{{ field|as_crispy_field }}`).
+
+# Tutoriais em vídeo
+[Parte 1](https://drive.google.com/drive/u/0/folders/1cXKvT5o4z1iK_e6T2q_HVpGvwi-fF5Jf)
+[Parte 2](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)
+[Parte 3](https://drive.google.com/file/d/1kCa-YL_NsmHTQrwJvfN7HUlcjUJq7WDn/view?usp=sharing)
