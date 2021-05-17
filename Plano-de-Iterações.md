@@ -30,8 +30,8 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsável  | Finalizada
 ------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
-Usuário	      | Cadastrar perfil Cliente     | [#1]() [#2]() [#3]() [#4]() |    5     |              | Não
-Usuário	      | Cadastrar perfil Parceiro    | [#5]() [#6]() [#7]() [#8]() |    5     |              | Não
+Usuário	      | Cadastrar perfil Cliente     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#3](https://github.com/ES2-UFPI/Bando-Contra/issues/3) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     |              | Não
+Usuário	      | Cadastrar perfil Parceiro    | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#10](https://github.com/ES2-UFPI/Bando-Contra/issues/10) [#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     |              | Não
 Usuário	      | Visualizar perfil Cliente    | [#1]() [#9]() |    3     |              | Não
 Usuário       |	Visualizar perfil Parceiro   | [#5]() [#10]()         |    3     |              | Não
 Usuário       |	Editar perfil Cliente	     | [#1]() [#2]() [#11]() [#4]() |    5     |              | Não
