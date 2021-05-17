@@ -318,3 +318,4 @@ Para utilizar formulários crispy, deve incluir `{% crispy %}` no início do tem
 [Preparação para instalação do Ambiente de Desenvolvimento](https://drive.google.com/file/d/1Vpd842U8xp7gGsE67GOX1KQ08kSLaVIm/view?usp=sharing)<br>
 [Exemplo Básico](https://drive.google.com/file/d/1-8YWS8ziDgmcKpQh93oMZZjYaShdmatD/view)<br>
 [Exemplo de Persistência](https://drive.google.com/file/d/1kCa-YL_NsmHTQrwJvfN7HUlcjUJq7WDn/view?usp=sharing)<br>
+[Exemplo de Bootstrap e Crispy-forms](https://drive.google.com/file/d/1nfKNNbdUsr6RMCrRU91F7zBXxarfDPIh/view?usp=sharing)<br>
