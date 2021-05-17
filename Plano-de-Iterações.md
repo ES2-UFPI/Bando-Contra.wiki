@@ -32,7 +32,7 @@ Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsáve
 ------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
 Usuário	      | Cadastrar perfil Cliente     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#3](https://github.com/ES2-UFPI/Bando-Contra/issues/3) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     |              | Não
 Usuário	      | Cadastrar perfil Parceiro    | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#10](https://github.com/ES2-UFPI/Bando-Contra/issues/10) [#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     |              | Não
-Usuário	      | Visualizar perfil Cliente    | [#1]() [#9]() |    3     |              | Não
-Usuário       |	Visualizar perfil Parceiro   | [#5]() [#10]()         |    3     |              | Não
-Usuário       |	Editar perfil Cliente	     | [#1]() [#2]() [#11]() [#4]() |    5     |              | Não
-Usuário       |	Editar perfil Parceiro	     | [#5]() [#6]() [#12]() [#8]()|    5     |               | Não
+Usuário	      | Visualizar perfil Cliente    | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#7](https://github.com/ES2-UFPI/Bando-Contra/issues/7) [#8](https://github.com/ES2-UFPI/Bando-Contra/issues/8) |    3     |              | Não
+Usuário       |	Visualizar perfil Parceiro   | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#9](https://github.com/ES2-UFPI/Bando-Contra/issues/9) [#11](https://github.com/ES2-UFPI/Bando-Contra/issues/11) |    3     |              | Não
+Usuário       |	Editar perfil Cliente	     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#13](https://github.com/ES2-UFPI/Bando-Contra/issues/13) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     |              | Não
+Usuário       |	Editar perfil Parceiro	     | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#14](https://github.com/ES2-UFPI/Bando-Contra/issues/14) [[#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     |               | Não
