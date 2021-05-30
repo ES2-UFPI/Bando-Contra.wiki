@@ -62,4 +62,4 @@ Membro                                              | Desempenho                
 * Existia dependências entre issues de desenvolvedores diferentes, isso gerava muitos conflitos e tornava os testes bastante complicados;
 * Bugs nas funcionalidades só foram descobertos após o merge com a branch dev, por consequência, foi necessário criar issues para correção.
 ### Ações
-* Distribuir Issues de forma que um desenvolvedor dependa apenas de códigos escritos por ele mesmo ou que foram finalizados na sprint anterior;
+* Tentaremos distribuir Issues de forma que um desenvolvedor dependa apenas de códigos escritos por ele mesmo ou que foram finalizados na sprint anterior. Porém essa tarefa é complicada, poucos módulos são utilizados por grande parte do código.
