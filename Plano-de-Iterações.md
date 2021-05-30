@@ -30,9 +30,27 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsável  | Finalizada
 ------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
-Usuário	      | Cadastrar perfil Cliente     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#3](https://github.com/ES2-UFPI/Bando-Contra/issues/3) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Usuário	      | Cadastrar perfil Parceiro    | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#10](https://github.com/ES2-UFPI/Bando-Contra/issues/10) [#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     | [Carlos Eduardo](https://github.com/eduardocesb) [Francisco Jair](https://github.com/Francisco-Jair) | Não
-Usuário	      | Visualizar perfil Cliente    | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#7](https://github.com/ES2-UFPI/Bando-Contra/issues/7) [#8](https://github.com/ES2-UFPI/Bando-Contra/issues/8) |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Usuário       |	Visualizar perfil Parceiro   | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#9](https://github.com/ES2-UFPI/Bando-Contra/issues/9) [#11](https://github.com/ES2-UFPI/Bando-Contra/issues/11) |    3     | [Carlos Eduardo](https://github.com/eduardocesb) [Francisco Jair](https://github.com/Francisco-Jair) | Não
-Usuário       |	Editar perfil Cliente	     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#13](https://github.com/ES2-UFPI/Bando-Contra/issues/13) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Usuário       |	Editar perfil Parceiro	     | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#14](https://github.com/ES2-UFPI/Bando-Contra/issues/14) [#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     |  [Carlos Eduardo](https://github.com/eduardocesb) [Francisco Jair](https://github.com/Francisco-Jair) | Não
+Usuário	      | Cadastrar perfil Cliente     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#3](https://github.com/ES2-UFPI/Bando-Contra/issues/3) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Usuário	      | Cadastrar perfil Parceiro    | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#10](https://github.com/ES2-UFPI/Bando-Contra/issues/10) [#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     | [Carlos Eduardo](https://github.com/eduardocesb) [Francisco Jair](https://github.com/Francisco-Jair) | Sim
+Usuário	      | Visualizar perfil Cliente    | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#7](https://github.com/ES2-UFPI/Bando-Contra/issues/7) [#8](https://github.com/ES2-UFPI/Bando-Contra/issues/8) |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Usuário       |	Visualizar perfil Parceiro   | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#9](https://github.com/ES2-UFPI/Bando-Contra/issues/9) [#11](https://github.com/ES2-UFPI/Bando-Contra/issues/11) |    3     | [Carlos Eduardo](https://github.com/eduardocesb) [Francisco Jair](https://github.com/Francisco-Jair) | Sim
+Usuário       |	Editar perfil Cliente	     | [#1](https://github.com/ES2-UFPI/Bando-Contra/issues/1) [#2](https://github.com/ES2-UFPI/Bando-Contra/issues/2) [#13](https://github.com/ES2-UFPI/Bando-Contra/issues/13) [#4](https://github.com/ES2-UFPI/Bando-Contra/issues/4) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Usuário       |	Editar perfil Parceiro	     | [#5](https://github.com/ES2-UFPI/Bando-Contra/issues/5) [#6](https://github.com/ES2-UFPI/Bando-Contra/issues/6) [#14](https://github.com/ES2-UFPI/Bando-Contra/issues/14) [#12](https://github.com/ES2-UFPI/Bando-Contra/issues/12) |    5     |  [Carlos Eduardo](https://github.com/eduardocesb) [Francisco Jair](https://github.com/Francisco-Jair) | Sim
+
+## Avaliação de desempenho
+Membro                                              | Desempenho                                  | Avaliação
+--------------------------------------------------- | ------------------------------------------- | ---------
+[Anderson Baêta](https://github.com/abaeta)         | Executou com êxito as atividades propostas. | 1.0
+[Carlos Eduardo](https://github.com/eduardocesb)    | Executou com êxito as atividades propostas. | 1.0
+[Francisco Jair](https://github.com/Francisco-Jair) | Executou com êxito as atividades propostas. | 1.0
+[Pedro Antonio](https://github.com/PedroAntonioFS)  | Executou com êxito as atividades propostas. | 1.0
+
+## Sprint Review
+### Planejado
+
+### Implementado
+Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
+
+## Sprint Retrospective
+### Problemas
+### Ações
