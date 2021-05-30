@@ -47,6 +47,12 @@ Membro                                              | Desempenho                
 
 ## Sprint Review
 ### Planejado
+Cadastrar perfil Cliente: Permitir que um usuário Cliente se cadastre no sistema.
+Cadastrar perfil Parceiro: Permitir que um usuário Parceiro se cadastre no sistema.
+Visualizar perfil Cliente: Permitir que um usuário Cliente consiga verificar o perfil cadastrado.
+Visualizar perfil Parceiro: Permitir a um usuário Parceiro a visualização do seu perfil cadastrado no sistema.
+Editar perfil Cliente: Permitir ao usuário Cliente a edição do perfil cadastrado.
+Editar perfil Parceiro: Permitir a um usuário Parceiro a edição do seu perfil cadastrado.
 
 ### Implementado
 Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
