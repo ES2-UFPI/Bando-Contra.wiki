@@ -1,11 +1,14 @@
 # Atalhos
 [1º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#1º-Iteração)
+[2º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#2º-Iteração)
 
 # Histórico de revisões deste documento
 
 Data       | Versão | Descrição              | Ator
 ---------- | ------ | ---------------------- | ----
 13/05/2021 | 0.1    | Sprint 1: Planejamento | [Anderson Baêta](https://github.com/abaeta)
+31/05/2021 | 0.1    | Sprint 1: Planejamento | [Anderson Baêta](https://github.com/abaeta)
+09/06/2021 | 0.1    | Sprint 1: Planejamento | [Carlos Eduardo](https://github.com/eduardocesb)
 
 # 1º Iteração
 
@@ -63,3 +66,35 @@ Membro                                              | Desempenho                
 * Bugs nas funcionalidades só foram descobertos após o merge com a branch dev, por consequência, foi necessário criar issues para correção.
 ### Ações
 * Tentaremos distribuir Issues de forma que um desenvolvedor dependa apenas de códigos escritos por ele mesmo ou que foram finalizados na sprint anterior. Porém essa tarefa é complicada, poucos módulos são utilizados por grande parte do código.
+
+# 2º Iteração
+
+## Informações do Sprint
+Descrição       | Valor
+--------------- | -----
+Data de início  | 14/06/2021
+Data de Término | 28/05/2021
+Total de Pontos | 32
+Duração         | 14
+Líder           | [Carlos Eduardo](https://github.com/eduardocesb)
+
+## Papéis
+Papéis                    | Nome
+------------------------- | ----
+Desenvolvedor e Avaliador | [Anderson Baêta](https://github.com/abaeta)
+Desenvolvedor e Avaliador | [Carlos Eduardo](https://github.com/eduardocesb)
+Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
+Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
+
+## História Planejada do Sprint
+
+Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
+------------  |  ------------------------    | ------- | -------- | ----------- | -----------
+Agenda	      | Cadastrar eventos na Agenda do Parceiro | ------- |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Agenda	      | Visualizar eventos na Agenda do Parceiro | ------- |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Agenda	      | Editar eventos da Agenda do Parceiro | ------- |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Agenda        |	Excluir eventos da Agenda do Parceiro | ------- |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço       |	Solicitar serviço | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço       |	Parear Cliente e Parceiro | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço       |	Visualizar serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço       |	Editar Status do serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
