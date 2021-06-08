@@ -1,5 +1,6 @@
 # Atalhos
 [1º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#1º-Iteração)
+
 [2º Iteração](https://github.com/ES2-UFPI/Bando-Contra/wiki/Plano-de-Iterações#2º-Iteração)
 
 # Histórico de revisões deste documento
@@ -94,7 +95,7 @@ Agenda	      | Cadastrar eventos na Agenda do Parceiro | ------- |    5     | [A
 Agenda	      | Visualizar eventos na Agenda do Parceiro | ------- |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
 Agenda	      | Editar eventos da Agenda do Parceiro | ------- |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
 Agenda        |	Excluir eventos da Agenda do Parceiro | ------- |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço       |	Solicitar serviço | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço       |	Parear Cliente e Parceiro | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço       |	Visualizar serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço       |	Editar Status do serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Serviço       |	Solicitar serviço | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço       |	Parear Cliente e Parceiro | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço       |	Visualizar serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço       |	Editar Status do serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
