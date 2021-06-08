@@ -9,7 +9,7 @@ Data       | Versão | Descrição              | Ator
 ---------- | ------ | ---------------------- | ----
 13/05/2021 | 0.1    | Sprint 1: Planejamento | [Anderson Baêta](https://github.com/abaeta)
 31/05/2021 | 0.1    | Sprint 1: Planejamento | [Anderson Baêta](https://github.com/abaeta)
-09/06/2021 | 0.1    | Sprint 1: Planejamento | [Carlos Eduardo](https://github.com/eduardocesb)
+09/06/2021 | 0.2    | Sprint 2: Planejamento | [Carlos Eduardo](https://github.com/eduardocesb)
 
 # 1º Iteração
 
