@@ -91,11 +91,11 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
 ------------  |  ------------------------    | ------- | -------- | ----------- | -----------
-Agenda	      | Cadastrar eventos na Agenda do Parceiro | ------- |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Agenda	      | Visualizar eventos na Agenda do Parceiro | ------- |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Agenda	      | Editar eventos da Agenda do Parceiro | ------- |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Agenda        |	Excluir eventos da Agenda do Parceiro | ------- |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço       |	Solicitar serviço | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço       |	Parear Cliente e Parceiro | ------- |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço       |	Visualizar serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço       |	Editar Status do serviço | ------- |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Agenda	      | Cadastrar eventos na Agenda do Parceiro | [#42]() [#43]() [#44]() [#45]() |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Agenda	      | Visualizar eventos na Agenda do Parceiro | []() []() []() |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Agenda	      | Editar eventos da Agenda do Parceiro | []() []() []() []() |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Agenda        |	Excluir eventos da Agenda do Parceiro | []() []() []() |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Serviço       |	Solicitar serviço | []() []() []() []() |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço       |	Parear Cliente e Parceiro | []() |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço       |	Visualizar serviço | []() []() []() |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço       |	Editar Status do serviço | []() []() []() []() |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
