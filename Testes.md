@@ -8,9 +8,10 @@
 4. Após implementar os testes use o comando abaixo para rodar os testes.
 
 ~~~Windows
-python manage.py test
+python manage.py test caminho.para.arquivo
 ~~~
 ~~~Linux ou MacOs
-python3 manage.py test
+python3 manage.py test caminho.para.arquivo
 ~~~
 
+Veja o tutorial no [link](https://drive.google.com/file/d/1w_8rrdXwnRCB--AgEJXw4eFhB98a6ptU/view?usp=sharing) caso tenha alguma dúvida.
