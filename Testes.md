@@ -14,4 +14,4 @@ python manage.py test caminho.para.arquivo
 python3 manage.py test caminho.para.arquivo
 ~~~
 
-Veja o tutorial no [link](https://drive.google.com/file/d/1w_8rrdXwnRCB--AgEJXw4eFhB98a6ptU/view?usp=sharing) caso tenha alguma dúvida.
+[Clique aqui para ver o tutorial caso tenha alguma dúvida](https://drive.google.com/file/d/1w_8rrdXwnRCB--AgEJXw4eFhB98a6ptU/view?usp=sharing)
