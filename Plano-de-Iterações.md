@@ -74,7 +74,7 @@ Membro                                              | Desempenho                
 Descrição       | Valor
 --------------- | -----
 Data de início  | 14/06/2021
-Data de Término | 28/05/2021
+Data de Término | 28/06/2021
 Total de Pontos | 32
 Duração         | 14
 Líder           | [Carlos Eduardo](https://github.com/eduardocesb)
