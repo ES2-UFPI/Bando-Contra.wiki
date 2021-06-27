@@ -13,7 +13,7 @@ Data       | Versão | Descrição              | Ator
 
 # 1º Iteração
 
-## Informações do Sprint
+## Informações da Sprint
 Descrição       | Valor
 --------------- | -----
 Data de início  | 17/05/2021
@@ -70,7 +70,7 @@ Membro                                              | Desempenho                
 
 # 2º Iteração
 
-## Informações do Sprint
+## Informações da Sprint
 Descrição       | Valor
 --------------- | -----
 Data de início  | 14/06/2021
