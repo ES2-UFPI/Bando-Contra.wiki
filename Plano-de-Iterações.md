@@ -99,3 +99,25 @@ Serviço       |	Solicitar serviço | [#54](https://github.com/ES2-UFPI/Bando-Co
 Serviço       |	Parear Cliente e Parceiro | [#55](https://github.com/ES2-UFPI/Bando-Contra/issues/55) |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
 Serviço       |	Visualizar serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#53](https://github.com/ES2-UFPI/Bando-Contra/issues/53) [#52](https://github.com/ES2-UFPI/Bando-Contra/issues/52) |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
 Serviço       |	Editar Status do serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#49](https://github.com/ES2-UFPI/Bando-Contra/issues/49) [#48](https://github.com/ES2-UFPI/Bando-Contra/issues/48) [#47](https://github.com/ES2-UFPI/Bando-Contra/issues/47) |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+
+## Avaliação de desempenho
+Membro                                              | Desempenho                                  | Avaliação
+--------------------------------------------------- | ------------------------------------------- | ---------
+[Anderson Baêta](https://github.com/abaeta)         | Executou com êxito as atividades propostas. | 1.0
+[Carlos Eduardo](https://github.com/eduardocesb)    | Executou com êxito as atividades propostas. | 1.0
+[Francisco Jair](https://github.com/Francisco-Jair) | Executou com êxito as atividades propostas. | 1.0
+[Pedro Antonio](https://github.com/PedroAntonioFS)  | Executou com êxito as atividades propostas. | 1.0
+
+## Sprint Review
+### Planejado
+* Cadastrar eventos na agenda do Parceiro: Permitir que um usuário Parceiro insira eventos da sua agenda.
+* Visualizar eventos na agenda do Parceiro: Permitir que um usuário Parceiro visualize os eventos cadastrados em sua agenda.
+* Editar eventos na agenda do Parceiro: Permitir ao usuário Parceiro edite os eventos cadastrados na sua agenda conforme a necessidade.
+* Excluir eventos na agenda do Parceiro: Permitir ao usuário Parceiro a exclusão de eventos finalizados ou cancelados.
+* Solicitar serviço: Permitir que um usuário Cliente faça a solicitação do serviço de encomenda de uma certa mercadoria.
+* Visualizar serviço: Permitir ao usuário Cliente a visualização da situação do serviço contratado.
+* Editar status do serviço: Permitir ao usuário Parceiro a alteração do status do transporte da encomenda conforme a situação.
+* Parear Cliente e Parceiro: Fazer a correta associação de um Cliente a um Parceiro de forma a agilizar o processo de transporte da mercadoria comprada.
+
+### Implementado
+* Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
