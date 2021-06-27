@@ -30,7 +30,7 @@ Desenvolvedor e Avaliador | [Carlos Eduardo](https://github.com/eduardocesb)
 Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
 Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
-## História Planejada do Sprint
+## História Planejada da Sprint
 
 Casos de Uso  | Tarefa                       | Issues   |  Pontos  | Responsável  | Finalizada
 ------------  |  ------------------------    | -------  | -------- |  ----------  | -----------
@@ -87,18 +87,18 @@ Desenvolvedor e Avaliador | [Carlos Eduardo](https://github.com/eduardocesb)
 Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
 Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
-## História Planejada do Sprint
+## História Planejada da Sprint
 
 Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
 ------------  |  ------------------------    | ------- | -------- | ----------- | -----------
-Agenda	      | Cadastrar eventos na Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#43](https://github.com/ES2-UFPI/Bando-Contra/issues/43) [#44](https://github.com/ES2-UFPI/Bando-Contra/issues/44) [#45](https://github.com/ES2-UFPI/Bando-Contra/issues/45) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Agenda	      | Visualizar eventos na Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#46](https://github.com/ES2-UFPI/Bando-Contra/issues/46) [#50](https://github.com/ES2-UFPI/Bando-Contra/issues/50) |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Agenda	      | Editar eventos da Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#43](https://github.com/ES2-UFPI/Bando-Contra/issues/43) [#36](https://github.com/ES2-UFPI/Bando-Contra/issues/36) [#45](https://github.com/ES2-UFPI/Bando-Contra/issues/45) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Agenda        |	Excluir eventos da Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#37](https://github.com/ES2-UFPI/Bando-Contra/issues/37) [#38](https://github.com/ES2-UFPI/Bando-Contra/issues/38) |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço       |	Solicitar serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#49](https://github.com/ES2-UFPI/Bando-Contra/issues/49) [#41](https://github.com/ES2-UFPI/Bando-Contra/issues/41) [#47](https://github.com/ES2-UFPI/Bando-Contra/issues/47) |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço       |	Parear Cliente e Parceiro | [#55](https://github.com/ES2-UFPI/Bando-Contra/issues/55) |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço       |	Visualizar serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#53](https://github.com/ES2-UFPI/Bando-Contra/issues/53) [#52](https://github.com/ES2-UFPI/Bando-Contra/issues/52) |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço       |	Editar Status do serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#49](https://github.com/ES2-UFPI/Bando-Contra/issues/49) [#48](https://github.com/ES2-UFPI/Bando-Contra/issues/48) [#47](https://github.com/ES2-UFPI/Bando-Contra/issues/47) |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Agenda	      | Cadastrar eventos na Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#43](https://github.com/ES2-UFPI/Bando-Contra/issues/43) [#44](https://github.com/ES2-UFPI/Bando-Contra/issues/44) [#45](https://github.com/ES2-UFPI/Bando-Contra/issues/45) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Agenda	      | Visualizar eventos na Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#46](https://github.com/ES2-UFPI/Bando-Contra/issues/46) [#50](https://github.com/ES2-UFPI/Bando-Contra/issues/50) |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Agenda	      | Editar eventos da Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#43](https://github.com/ES2-UFPI/Bando-Contra/issues/43) [#36](https://github.com/ES2-UFPI/Bando-Contra/issues/36) [#45](https://github.com/ES2-UFPI/Bando-Contra/issues/45) |    5     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Agenda        |	Excluir eventos da Agenda do Parceiro | [#42](https://github.com/ES2-UFPI/Bando-Contra/issues/42) [#37](https://github.com/ES2-UFPI/Bando-Contra/issues/37) [#38](https://github.com/ES2-UFPI/Bando-Contra/issues/38) |    3     | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço       |	Solicitar serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#49](https://github.com/ES2-UFPI/Bando-Contra/issues/49) [#41](https://github.com/ES2-UFPI/Bando-Contra/issues/41) [#47](https://github.com/ES2-UFPI/Bando-Contra/issues/47) |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Serviço       |	Parear Cliente e Parceiro | [#55](https://github.com/ES2-UFPI/Bando-Contra/issues/55) |    5     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Serviço       |	Visualizar serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#53](https://github.com/ES2-UFPI/Bando-Contra/issues/53) [#52](https://github.com/ES2-UFPI/Bando-Contra/issues/52) |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Serviço       |	Editar Status do serviço | [#54](https://github.com/ES2-UFPI/Bando-Contra/issues/54) [#49](https://github.com/ES2-UFPI/Bando-Contra/issues/49) [#48](https://github.com/ES2-UFPI/Bando-Contra/issues/48) [#47](https://github.com/ES2-UFPI/Bando-Contra/issues/47) |    3     | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 
 ## Avaliação de desempenho
 Membro                                              | Desempenho                                  | Avaliação
