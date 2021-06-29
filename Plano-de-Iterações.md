@@ -122,3 +122,13 @@ Membro                                              | Desempenho                
 
 ### Implementado
 * Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
+
+## Sprint Retrospective
+### Problemas
+* Dificuldades na integração do Django com o GitHub Actions. 
+* Bugs nas funcionalidades só foram descobertos após o merge com a branch dev, por consequência, foi necessário criar issues para correção.
+* Foi descoberta a necessidade de criar novas funcionalidades não previstas no Backlog.
+
+### Ações
+* Criar testes para todas as issues com a finalidade de evitar Bugs durante o merge. 
+* Adicionar novas funcionalidades ao plano da próxima Sprint.
