@@ -156,7 +156,7 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
 ------------  |  ------------------------    | ------- | -------- | ----------- | -------
-Serviço  | Create View listServices | ------- | -------- | 3 | Não
+Serviço  | Create View listServices | ------- | 3 | ------ | Não
 Serviço  | Create list Services template | ------- | 3 | ----------- | Não
 Serviço  | Create View listServices(Client) | ------- | 3 | ----------- | Não
 Serviço  | Create View listServices(Partner) | ------- | 3 | ----------- | Não
@@ -171,7 +171,7 @@ Agenda/Segurança | Add Partner Event Access Permissions | ------- | 8 | -------
 Serviço/Segurança | Add Client Service Access Permissions | ------- | 8 | ----------- | Não
 Serviço/Segurança | Add Partner Service Access Permissions | ------- | 8 | ----------- | Não
 Usuário/Segurança | Add Client Info Access Permissions | ------- | 8 | ----------- | Não
-Usuário/Segurança | Add Partner Info Access Permissions | 8 | -------- | ----------- | Não
+Usuário/Segurança | Add Partner Info Access Permissions | ------- | 8 | ----------- | Não
 Segurança | Add cryptography to passwords | ------- | 5 | ----------- | Não
 Segurança | Create view login | ------- | 3 | ----------- | Não
 Segurança | Create login template | ------- | 3 | ----------- | Não
