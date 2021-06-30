@@ -155,7 +155,7 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 ## História Planejada da Sprint
 
 Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
-------------  |  ------------------------    | ------- | -------- | ----------- | Não
+------------  |  ------------------------    | ------- | -------- | ----------- | -------
 Serviço  | Create View listServices | ------- | -------- | 3 | Não
 Serviço  | Create list Services template | ------- | 3 | ----------- | Não
 Serviço  | Create View listServices(Client) | ------- | 3 | ----------- | Não
