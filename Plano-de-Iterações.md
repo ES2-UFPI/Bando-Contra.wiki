@@ -20,7 +20,7 @@ Descrição       | Valor
 Data de início  | 17/05/2021
 Data de Término | 31/05/2021
 Total de Pontos | 26
-Duração         | 14
+Duração         | 15
 Líder           | [Anderson Baêta](https://github.com/abaeta)
 
 ## Papéis
@@ -77,7 +77,7 @@ Descrição       | Valor
 Data de início  | 14/06/2021
 Data de Término | 28/06/2021
 Total de Pontos | 32
-Duração         | 14
+Duração         | 15
 Líder           | [Carlos Eduardo](https://github.com/eduardocesb)
 
 ## Papéis
@@ -132,3 +132,22 @@ Membro                                              | Desempenho                
 ### Ações
 * Criar testes para todas as issues com a finalidade de evitar Bugs durante o merge. 
 * Adicionar novas funcionalidades ao plano da próxima Sprint.
+
+# 3º Iteração
+
+## Informações da Sprint
+Descrição       | Valor
+--------------- | -----
+Data de início  | 05/07/2021
+Data de Término | 19/07/2021
+Total de Pontos | 52
+Duração         | 15
+Líder           | [Pedro Antonio](https://github.com/PedroAntonioFS)
+
+## Papéis
+Papéis                    | Nome
+------------------------- | ----
+Desenvolvedor e Avaliador | [Anderson Baêta](https://github.com/abaeta)
+Desenvolvedor e Avaliador | [Carlos Eduardo](https://github.com/eduardocesb)
+Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
+Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
