@@ -151,3 +151,28 @@ Desenvolvedor e Avaliador | [Anderson Baêta](https://github.com/abaeta)
 Desenvolvedor e Avaliador | [Carlos Eduardo](https://github.com/eduardocesb)
 Desenvolvedor e Avaliador | [Francisco Jair](https://github.com/Francisco-Jair)
 Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
+
+## História Planejada da Sprint
+
+Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
+------------  |  ------------------------    | ------- | -------- | ----------- | Não
+Serviço  | Create View listServices | ------- | -------- | 3 | Não
+Serviço  | Create list Services template | ------- | 3 | ----------- | Não
+Serviço  | Create View listServices(Client) | ------- | 3 | ----------- | Não
+Serviço  | Create View listServices(Partner) | ------- | 3 | ----------- | Não
+Serviço  | Create Client Partner/Event Viewer | ------- | 2 | ----------- | Não
+Interface | Add Navigation Interface | ------- | 2 | ----------- | Não
+Agenda | Add Robust Validation on Creation of Events | ------- | 2 | ----------- | Não
+Serviço | Create Notify Status module | ------- | 2 | ----------- | Não
+Serviço | Add Delivery Evaluation | ------- | 5 | ----------- | Não
+Serviço | Add Service Feedback | ------- | 5 | ----------- | Não
+Agenda/Segurança | Add Client Event Access Permissions | ------- | 8 | ----------- | Não
+Agenda/Segurança | Add Partner Event Access Permissions | ------- | 8 | ----------- | Não
+Serviço/Segurança | Add Client Service Access Permissions | ------- | 8 | ----------- | Não
+Serviço/Segurança | Add Partner Service Access Permissions | ------- | 8 | ----------- | Não
+Usuário/Segurança | Add Client Info Access Permissions | ------- | 8 | ----------- | Não
+Usuário/Segurança | Add Partner Info Access Permissions | 8 | -------- | ----------- | Não
+Segurança | Add cryptography to passwords | ------- | 5 | ----------- | Não
+Segurança | Create view login | ------- | 3 | ----------- | Não
+Segurança | Create login template | ------- | 3 | ----------- | Não
+Segurança | Create view logout | ------- | 3 | ----------- | Não
