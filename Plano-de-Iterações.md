@@ -156,13 +156,13 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
 ------------  |  ------------------------    | ------- | -------- | ----------- | -------
-Serviço  | Create list Services template | [#81](https://github.com/ES2-UFPI/Bando-Contra/issues/81) | 3 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço  | Create list Services template | [#81](https://github.com/ES2-UFPI/Bando-Contra/issues/81) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
 Serviço  | Create View listServices(Client) | [#82](https://github.com/ES2-UFPI/Bando-Contra/issues/82) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
 Serviço  | Create View listServices(Partner) | [#83](https://github.com/ES2-UFPI/Bando-Contra/issues/83) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
 Serviço  | Create Client Partner/Event Viewer | [#84](https://github.com/ES2-UFPI/Bando-Contra/issues/84) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
 Interface | Add Navigation Interface | [#85](https://github.com/ES2-UFPI/Bando-Contra/issues/85) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
 Agenda | Add Robust Validation on Creation of Events | [#86](https://github.com/ES2-UFPI/Bando-Contra/issues/86) | 2 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço | Create Notify Status module | [#87](https://github.com/ES2-UFPI/Bando-Contra/issues/87) | 2 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Serviço | Create Notify Status module | [#87](https://github.com/ES2-UFPI/Bando-Contra/issues/87) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
 Serviço | Add Delivery Evaluation | [#88](https://github.com/ES2-UFPI/Bando-Contra/issues/88) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
 Serviço | Add Service Feedback | [#89](https://github.com/ES2-UFPI/Bando-Contra/issues/89) | 5 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
 Agenda/Segurança | Add Client Event Access Permissions | [#90](https://github.com/ES2-UFPI/Bando-Contra/issues/90) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
