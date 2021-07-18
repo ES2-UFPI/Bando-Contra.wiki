@@ -156,22 +156,52 @@ Desenvolvedor e Avaliador | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 Casos de Uso  | Tarefa                       | Issues  |  Pontos  | Responsável | Finalizada
 ------------  |  ------------------------    | ------- | -------- | ----------- | -------
-Serviço  | Create list Services template | [#81](https://github.com/ES2-UFPI/Bando-Contra/issues/81) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço  | Create View listServices(Client) | [#82](https://github.com/ES2-UFPI/Bando-Contra/issues/82) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço  | Create View listServices(Partner) | [#83](https://github.com/ES2-UFPI/Bando-Contra/issues/83) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço  | Create Client Partner/Event Viewer | [#84](https://github.com/ES2-UFPI/Bando-Contra/issues/84) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Interface | Add Navigation Interface | [#85](https://github.com/ES2-UFPI/Bando-Contra/issues/85) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Agenda | Add Robust Validation on Creation of Events | [#86](https://github.com/ES2-UFPI/Bando-Contra/issues/86) | 2 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Serviço  | Create list Services template | [#81](https://github.com/ES2-UFPI/Bando-Contra/issues/81) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço  | Create View listServices(Client) | [#82](https://github.com/ES2-UFPI/Bando-Contra/issues/82) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço  | Create View listServices(Partner) | [#83](https://github.com/ES2-UFPI/Bando-Contra/issues/83) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço  | Create Client Partner/Event Viewer | [#84](https://github.com/ES2-UFPI/Bando-Contra/issues/84) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Interface | Add Navigation Interface | [#85](https://github.com/ES2-UFPI/Bando-Contra/issues/85) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Agenda | Add Robust Validation on Creation of Events | [#86](https://github.com/ES2-UFPI/Bando-Contra/issues/86) | 2 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 Serviço | Create Notify Status module | [#87](https://github.com/ES2-UFPI/Bando-Contra/issues/87) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço | Add Delivery Evaluation | [#88](https://github.com/ES2-UFPI/Bando-Contra/issues/88) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço | Add Service Feedback | [#89](https://github.com/ES2-UFPI/Bando-Contra/issues/89) | 5 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Serviço | Add Delivery Evaluation | [#88](https://github.com/ES2-UFPI/Bando-Contra/issues/88) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Serviço | Add Service Feedback | [#89](https://github.com/ES2-UFPI/Bando-Contra/issues/89) | 5 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 Agenda/Segurança | Add Client Event Access Permissions | [#90](https://github.com/ES2-UFPI/Bando-Contra/issues/90) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Agenda/Segurança | Add Partner Event Access Permissions | [#91](https://github.com/ES2-UFPI/Bando-Contra/issues/91) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Serviço/Segurança | Add Client Service Access Permissions | [#92](https://github.com/ES2-UFPI/Bando-Contra/issues/92) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Serviço/Segurança | Add Partner Service Access Permissions | [#93](https://github.com/ES2-UFPI/Bando-Contra/issues/93) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Agenda/Segurança | Add Partner Event Access Permissions | [#91](https://github.com/ES2-UFPI/Bando-Contra/issues/91) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Serviço/Segurança | Add Client Service Access Permissions | [#92](https://github.com/ES2-UFPI/Bando-Contra/issues/92) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Serviço/Segurança | Add Partner Service Access Permissions | [#93](https://github.com/ES2-UFPI/Bando-Contra/issues/93) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 Usuário/Segurança | Add Client Info Access Permissions | [#94](https://github.com/ES2-UFPI/Bando-Contra/issues/94) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Usuário/Segurança | Add Partner Info Access Permissions | [#95](https://github.com/ES2-UFPI/Bando-Contra/issues/95) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
-Segurança | Add cryptography to passwords | [#96](https://github.com/ES2-UFPI/Bando-Contra/issues/96) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Segurança | Create view login | [#97](https://github.com/ES2-UFPI/Bando-Contra/issues/97) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Usuário/Segurança | Add Partner Info Access Permissions | [#95](https://github.com/ES2-UFPI/Bando-Contra/issues/95) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+Segurança | Add cryptography to passwords | [#96](https://github.com/ES2-UFPI/Bando-Contra/issues/96) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
+Segurança | Create view login | [#97](https://github.com/ES2-UFPI/Bando-Contra/issues/97) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 Segurança | Create login template | [#98](https://github.com/ES2-UFPI/Bando-Contra/issues/98) | 3 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
-Segurança | Create view logout | [#99](https://github.com/ES2-UFPI/Bando-Contra/issues/99) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Não
+Segurança | Create view logout | [#99](https://github.com/ES2-UFPI/Bando-Contra/issues/99) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
+
+## Avaliação de desempenho
+Membro                                              | Desempenho                                  | Avaliação
+--------------------------------------------------- | ------------------------------------------- | ---------
+[Anderson Baêta](https://github.com/abaeta)         | Executou com êxito as atividades propostas. | 1.0
+[Carlos Eduardo](https://github.com/eduardocesb)    | Executou com êxito as atividades propostas. | 1.0
+[Francisco Jair](https://github.com/Francisco-Jair) | Executou com êxito as atividades propostas. | 1.0
+[Pedro Antonio](https://github.com/PedroAntonioFS)  | Executou com êxito as atividades propostas. | 1.0
+
+## Sprint Review
+### Planejado
+* Interface com lista de serviços de um cliente
+* Interface com lista de serviços de um parceiro
+* Visualização de parceiros/eventos disponíveis para os clientes
+* Interface para navegação
+* Validação robusta na criação de eventos
+* Notificar Status por e-mail
+* Finalização de um serviço
+* Definir as permissões de acesso a eventos
+* Definir as permissões de acesso a serviços
+* Definir as permissões de acesso de informações de usuários
+* Criptografia em senhas
+* Autenticar usuário
+
+### Implementado
+* Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
+
+## Sprint Retrospective
+### Problemas
+* Bugs nas funcionalidades só foram descobertos após o merge com a branch dev, por consequência, foi necessário criar issues para correção.
