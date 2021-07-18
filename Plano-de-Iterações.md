@@ -13,8 +13,8 @@ Data       | Versão | Descrição              | Ator
 31/05/2021 | 0.2    | Sprint 1: Review e Retrospective | [Anderson Baêta](https://github.com/abaeta)
 09/06/2021 | 0.3    | Sprint 2: Planejamento | [Carlos Eduardo](https://github.com/eduardocesb)
 28/06/2021 | 0.4    | Sprint 2: Review e Retrospective | [Carlos Eduardo](https://github.com/eduardocesb)
-09/06/2021 | 0.5    | Sprint 3: Planejamento | [Pedro Antonio](https://github.com/PedroAntonioFS)
-28/06/2021 | 0.6    | Sprint 3: Review e Retrospective | [Pedro Antonio](https://github.com/PedroAntonioFS)
+05/07/2021 | 0.5    | Sprint 3: Planejamento | [Pedro Antonio](https://github.com/PedroAntonioFS)
+19/07/2021 | 0.6    | Sprint 3: Review e Retrospective | [Pedro Antonio](https://github.com/PedroAntonioFS)
 
 # 1º Iteração
 
