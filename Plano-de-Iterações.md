@@ -166,18 +166,18 @@ Serviço  | Create View listServices(Partner) | [#83](https://github.com/ES2-UFP
 Serviço  | Create Client Partner/Event Viewer | [#84](https://github.com/ES2-UFPI/Bando-Contra/issues/84) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Interface | Add Navigation Interface | [#85](https://github.com/ES2-UFPI/Bando-Contra/issues/85) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Agenda | Add Robust Validation on Creation of Events | [#86](https://github.com/ES2-UFPI/Bando-Contra/issues/86) | 2 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
-Serviço | Create Notify Status module | [#87](https://github.com/ES2-UFPI/Bando-Contra/issues/87) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Serviço | Create Notify Status module | [#87](https://github.com/ES2-UFPI/Bando-Contra/issues/87) | 2 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Serviço | Add Delivery Evaluation | [#88](https://github.com/ES2-UFPI/Bando-Contra/issues/88) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Serviço | Add Service Feedback | [#89](https://github.com/ES2-UFPI/Bando-Contra/issues/89) | 5 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
-Agenda/Segurança | Add Client Event Access Permissions | [#90](https://github.com/ES2-UFPI/Bando-Contra/issues/90) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Agenda/Segurança | Add Client Event Access Permissions | [#90](https://github.com/ES2-UFPI/Bando-Contra/issues/90) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Agenda/Segurança | Add Partner Event Access Permissions | [#91](https://github.com/ES2-UFPI/Bando-Contra/issues/91) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 Serviço/Segurança | Add Client Service Access Permissions | [#92](https://github.com/ES2-UFPI/Bando-Contra/issues/92) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Serviço/Segurança | Add Partner Service Access Permissions | [#93](https://github.com/ES2-UFPI/Bando-Contra/issues/93) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
-Usuário/Segurança | Add Client Info Access Permissions | [#94](https://github.com/ES2-UFPI/Bando-Contra/issues/94) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Usuário/Segurança | Add Client Info Access Permissions | [#94](https://github.com/ES2-UFPI/Bando-Contra/issues/94) | 8 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Usuário/Segurança | Add Partner Info Access Permissions | [#95](https://github.com/ES2-UFPI/Bando-Contra/issues/95) | 8 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 Segurança | Add cryptography to passwords | [#96](https://github.com/ES2-UFPI/Bando-Contra/issues/96) | 5 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Segurança | Create view login | [#97](https://github.com/ES2-UFPI/Bando-Contra/issues/97) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
-Segurança | Create login template | [#98](https://github.com/ES2-UFPI/Bando-Contra/issues/98) | 3 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Não
+Segurança | Create login template | [#98](https://github.com/ES2-UFPI/Bando-Contra/issues/98) | 3 | [Francisco Jair](https://github.com/Francisco-Jair) [Carlos Eduardo](https://github.com/eduardocesb) | Sim
 Segurança | Create view logout | [#99](https://github.com/ES2-UFPI/Bando-Contra/issues/99) | 3 | [Anderson Baêta](https://github.com/abaeta) [Pedro Antonio](https://github.com/PedroAntonioFS) | Sim
 
 ## Avaliação de desempenho
